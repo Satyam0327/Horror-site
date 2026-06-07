@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import './globals.css'; // Global styles
 
 export const metadata: Metadata = {
-  title: 'My Google AI Studio App',
-  description: 'My Google AI Studio App',
+  title: 'Horror site ',
+  description: 'Not for faint hearted person',
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
