@@ -1,0 +1,6 @@
+{
+  "name": "The Sentient Archive",
+  "description": "A retro-designed academic interface exploring digital consciousness, which slowly destabilizes into a psychological horror experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
